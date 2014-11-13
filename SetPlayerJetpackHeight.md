@@ -27,14 +27,22 @@ The new height limit.
 
 CMD:setmaxheight(playerid, params[])
 {
-	new Float:height;
-	//If the entered parameters are incorrect, show him a message displaying the correct ones
-	if(sscanf(params, "f", height)) return SendClientMessage(playerid, -1, "Correct usage: /setmaxheight height");
+	//If the player has the SA-MP+ plugin installed
+	if(IsUsingSAMPP(playerid))
+	{
+		new Float:height;
+		//If the entered parameters are incorrect, show him a message displaying the correct ones
+		if(sscanf(params, "f", height)) return SendClientMessage(playerid, -1, "Correct usage: /setmaxheight height");
 
-	//Set the max gainable height with a jetpack
-	SetPlayerJetpackHeight(playerid, height);
+		//Set the max gainable height with a jetpack
+		SetPlayerJetpackHeight(playerid, height);
 
-	SendClientMessage(playerid, -1, "New max height set!");
+		SendClientMessage(playerid, -1, "New max height set!");
+	}
+	else
+	{
+		SendClientMessage(playerid, -1, "You need the SA-MP+ plugin");
+	}
 
 	return 1;
 }
