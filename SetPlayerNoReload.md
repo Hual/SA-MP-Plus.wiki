@@ -1,0 +1,56 @@
+# SetPlayerNoReload
+_Allows a player to continuously shoot without reloading_
+
+***
+
+## Parameters
+
+```pawn 
+playerid
+```
+The player's id.
+```pawn
+bool:Toggle
+```
+Whether you want to enable it or not.
+
+Can be either ```true``` or ```false```.
+
+
+## Returns
+```pawn
+    0 if player is not connected
+```
+
+### Usage
+```pawn
+
+CMD:noreload(playerid, params[])
+{
+
+	static bool:noReload[MAX_PLAYERS];
+
+	//If player already has no-reload mode enabled
+	if(noReload[playerid])
+	{
+		//Turn off his no-reload mode and send him a message
+		//saying no-reload is now turned off
+		SetPlayerNoReload(playerid, false);
+		SendClientMessage(playerid, -1, "No-reload mode set to OFF");
+	}
+	//If no-reload mode is not enabled
+	else 
+	{
+		//If the player is online
+		if(IsPlayerConnected(playerid))
+		{
+			SetPlayerNoReload(playerid, true);
+			//Enable it and send a message
+			SendClientMessage(playerid, -1, "No-reload mode set to ON");
+			noReload[playerid] = true;
+		}
+		
+	}
+	return 1;
+}
+```
