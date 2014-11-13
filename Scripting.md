@@ -76,10 +76,37 @@
     <td></td>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerCheckpointEx">SetPlayerCheckpointEx</a> </td>
   </tr>
+    <tr>
+  	<td></td>
+  	<td></td>
+  	<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerCheckpointEx">SetPlayerCheckpointColour</a>
+  </tr>
   <tr>
     <td></td>
     <td></td>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetRadioStationForPlayer">SetRadioStationForPlayer</a> </td>
+  </tr>
+
+  <tr>
+  	<td></td>
+  	<td></td>
+  	<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerRaceCheckpointEx">SetPlayerRaceCheckpointEx</a>
+  </tr>
+  <tr>
+  	<td></td>
+  	<td></td>
+  	<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerRaceCheckpointColour">SetPlayerRaceCheckpointColour</a>
+  </tr>
+
+   <tr>
+  	<td></td>
+  	<td></td>
+  	<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetWaveHeightForPlayer">SetWaveHeightForPlayer</a>
+  </tr>
+   <tr>
+  	<td></td>
+  	<td></td>
+  	<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetWaveHeightForAll">SetWaveHeightForAll</a>
   </tr>
 </table>
 
