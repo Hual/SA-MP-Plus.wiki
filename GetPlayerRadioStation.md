@@ -25,19 +25,27 @@ Else
 
 CMD:getradio(playerid, params[])
 {
-    new targetid;
-    //If the entered parameters are incorrect, show him a message displaying the correct ones
-    if(sscanf(params, "u", targetid)) return SendClientMessage(playerid, -1, "Correct usage: /getradio targetid");
+	//If the player has the SA-MP+ plugin installed
+	if(IsUsingSAMPP(playerid))
+	{
+	    new targetid;
+	    //If the entered parameters are incorrect, show him a message displaying the correct ones
+	    if(sscanf(params, "u", targetid)) return SendClientMessage(playerid, -1, "Correct usage: /getradio targetid");
 
-    if(IsPlayerInAnyVehicle(targetid))
-    {
-        new radioId = GetPlayerRadioStation(targetid);
-        //You now have the player's radio id stored in the variable radioId
-    }
-    else
-    {
-        SendClientMessage(playerid, -1, "The requested player is not in a vehicle");
-    }
+	    if(IsPlayerInAnyVehicle(targetid))
+	    {
+	        new radioId = GetPlayerRadioStation(targetid);
+	        //You now have the player's radio id stored in the variable radioId
+	    }
+	    else
+	    {
+	        SendClientMessage(playerid, -1, "The requested player is not in a vehicle");
+	    }
+	}
+	else
+	{
+		SendClientMessage(playerid, -1, "You need the SA-MP+ plugin");
+	}
 
     return 1;  
 }
