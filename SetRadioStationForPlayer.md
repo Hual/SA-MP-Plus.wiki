@@ -22,7 +22,23 @@ The [station id](https://github.com/KingHual/SA-MP-Plus/wiki/Radio-Stations).
 
 ### Usage
 ```pawn
-//Coming soon...
+CMD:setradio(playerid, params[])
+{
+	new stationId, targetid;
+	//If the player entered the wrong parameters, send him a message with the correct ones
+	if(sscanf(params, "ui", targetid, stationId)) return SendClientMessage(playerid, -1, "Correct usage: /setradio playerid stationid");
+
+	if(!IsPlayerConnected(targetid)) return SendClientMessage(playerid, -1, "The requested player doesn't appear to be online");
+	if(!IsPlayerInAnyVehicle(targetid)) return SendClientMessage(playerid, -1, "The requested player is not in a vehicle");
+
+	//If the stationId variable is less than 1 or greater than 13, tell the user the correct range
+	if(stationId < 1 || stationId > 13) return SendClientMessage(playerid, -1, "Radio IDs range from 1-13");
+
+	//Set the player's radio station
+	SetRadioStationForPlayer(targetid, stationId);
+
+	return 1;
+}
 ```
 
 **See also**
