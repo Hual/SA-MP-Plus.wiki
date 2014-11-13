@@ -81,5 +81,33 @@
 </table>
 
 ## Callbacks
+<table>
+	<tr>
+		<th>Callbacks</th>
+		<th></th>
+	</tr>
+	<tr>
+		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerOpenPauseMenu">OnPlayerOpenPauseMenu</td></a>
+		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerClosePauseMenu">OnPlayerClosePauseMenu</td></a>
+	</tr>
 
-_Coming soon..._
+	<tr>
+		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerEnterPauseSubMenu">OnPlayerEnterPauseSubMenu</td></a>
+		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnDriverDriveByShot">OnDriverDriveByShot</td></a>
+	</tr>
+
+	<tr>
+		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerStunt">OnPlayerStunt</td></a>
+		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerResolutionChange">OnPlayerResolutionChange</td></a>
+	</tr>
+
+	<tr>
+		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerSAMPPConnect">OnPlayerSAMPPConnect</td></a>
+		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerSAMPPJoin">OnPlayerSAMPPJoin</td></a>
+	</tr>
+
+	<tr>
+		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerClick">OnPlayerClick</td></a>
+		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerChangeRadioStation">OnPlayerChangeRadioStation</td></a>
+	</tr>
+</table>
