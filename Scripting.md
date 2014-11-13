@@ -79,3 +79,7 @@
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetRadioStationForPlayer">SetRadioStationForPlayer</a> </td>
   </tr>
 </table>
+
+## Callbacks
+
+_Coming soon..._
