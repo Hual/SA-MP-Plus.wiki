@@ -1,0 +1,55 @@
+### Useful Scripting Resources
+| IDs            	| Player         	| Stunts      	| Colours     	|
+|----------------	|----------------	|-------------	|-------------	|
+| Pause IDs      	| Player Actions 	| Stunt Types 	| HUD Colours 	|
+| Radio Stations 	|                	|             	|             	|
+| HUD Components 	|                	|             	|             	|
+
+## Functions
+<table>
+  <tr>
+    <th>G</th>
+    <th>I</th>
+    <th>S</th>
+  </tr>
+  <tr>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/GetPlayerAircraftHeight">GetPlayerAircraftHeight</a> </td>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/IsPlayerInPauseMenu">IsPlayerInPauseMenu</a> </td>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerAircraftHeight">SetPlayerAircraftHeight</a> </td>
+  </tr>
+  <tr>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/GetPlayerJetpackHeight">GetPlayerJetpackHeight</a> </td>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/IsUsingSAMPP">IsUsingSAMPP</a> </td>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetBlurIntensity">SetBlurIntensity</a> </td>
+  </tr>
+  <tr>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/GetPlayerRadioStation">GetPlayerRadioStation</a> </td>
+    <td> <a href="url"></a> </td>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerGameSpeed">SetPlayerGameSpeed</a> </td>
+  </tr>
+  <tr>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/GetPlayerResolution">GetPlayerResolution</a> </td>
+    <td> <a href="url"></a> </td>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerHUDComponentColour">SetPlayerHUDComponentColour</a> </td>
+  </tr>
+  <tr>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/GetPlayerVehicleBlips">GetPlayerVehicleBlips</a> </td>
+    <td> <a href="url"></a> </td>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerNoReload">SetPlayerNoReload</a> </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerPedAnims">SetPlayerPedAnims</a> </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerJetpackHeight">SetPlayerJetpackHeight</a> </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerCheckpointEx">SetPlayerCheckpointEx</a> </td>
+  </tr>
+</table>
