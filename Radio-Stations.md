@@ -1,15 +1,59 @@
-```
-RADIO_PLAYBACKFM
-RADIO_KROSE
-RADIO_KDST
-RADIO_BOUNCEFM
-RADIO_SFUR
-RADIO_LOSSANTOS
-RADIO_RADIOX
-RADIO_CSR
-RADIO_KJAHWEST
-RADIO_MASTERSOUNDS
-RADIO_WCTR
-RADIO_UTP
-RADIO_OFF
-```
+<table>
+  <tr>
+    <th>ID</th>
+    <th>Define</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>RADIO_PLAYBACKFM</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>RADIO_KROSE</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>RADIO_KDST</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>RADIO_BOUNCEFM</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>RADIO_SFUR</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>RADIO_LOSSANTOS</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td>RADIO_RADIOX</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td>RADIO_CSR</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td>RADIO_HJAHWEST</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td>RADIO_MASTERSOUNDS</td>
+  </tr>
+  <tr>
+    <td>11</td>
+    <td>RADIO_WCTR</td>
+  </tr>
+  <tr>
+    <td>12</td>
+    <td>RADIO_UTP</td>
+  </tr>
+  <tr>
+    <td>13</td>
+    <td>RADIO_OFF</td>
+  </tr>
+
+</table>
