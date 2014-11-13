@@ -38,6 +38,7 @@ CMD:setradio(playerid, params[])
 	//Set the player's radio station
 	SetRadioStationForPlayer(targetid, stationId);
 
+	//Send message telling the user that the radio station has been changed
 	SendClientMessage(playerid, -1, "The requested player's radio station has been changed successfully");
 
 	return 1;
