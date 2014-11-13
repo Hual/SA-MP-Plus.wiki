@@ -29,29 +29,36 @@ Can be either ```true``` or ```false```.
 
 CMD:noreload(playerid, params[])
 {
-
-	static bool:noReload[MAX_PLAYERS];
-
-	//If player already has no-reload mode enabled
-	if(noReload[playerid])
+	//If the player has the SA-MP+ plugin installed
+	if(IsUsingSAMPP(playerid))
 	{
-		//Turn off his no-reload mode and send him a message
-		//saying no-reload is now turned off
-		SetPlayerNoReload(playerid, false);
-		SendClientMessage(playerid, -1, "No-reload mode set to OFF");
-	}
-	//If no-reload mode is not enabled
-	else 
-	{
-		//If the player is online
-		if(IsPlayerConnected(playerid))
+		static bool:noReload[MAX_PLAYERS];
+
+		//If player already has no-reload mode enabled
+		if(noReload[playerid])
 		{
-			SetPlayerNoReload(playerid, true);
-			//Enable it and send a message
-			SendClientMessage(playerid, -1, "No-reload mode set to ON");
-			noReload[playerid] = true;
+			//Turn off his no-reload mode and send him a message
+			//saying no-reload is now turned off
+			SetPlayerNoReload(playerid, false);
+			SendClientMessage(playerid, -1, "No-reload mode set to OFF");
 		}
-		
+		//If no-reload mode is not enabled
+		else 
+		{
+			//If the player is online
+			if(IsPlayerConnected(playerid))
+			{
+				SetPlayerNoReload(playerid, true);
+				//Enable it and send a message
+				SendClientMessage(playerid, -1, "No-reload mode set to ON");
+				noReload[playerid] = true;
+			}
+			
+		}
+	}
+	else
+	{
+		SendClientMessage(playerid, -1, "You need the SA-MP+ plugin");
 	}
 	return 1;
 }
