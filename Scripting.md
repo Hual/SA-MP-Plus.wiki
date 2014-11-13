@@ -35,79 +35,95 @@
     <th>G</th>
     <th>I</th>
     <th>S</th>
+    <th>T</th>
   </tr>
   <tr>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/GetPlayerAircraftHeight">GetPlayerAircraftHeight</a> </td>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/IsPlayerInPauseMenu">IsPlayerInPauseMenu</a> </td>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerAircraftHeight">SetPlayerAircraftHeight</a> </td>
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleHUDComponentForPlayer">ToggleHUDComponentForPlayer</a>
   </tr>
   <tr>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/GetPlayerJetpackHeight">GetPlayerJetpackHeight</a> </td>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/IsUsingSAMPP">IsUsingSAMPP</a> </td>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetBlurIntensity">SetBlurIntensity</a> </td>
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePauseMenuAbility">TogglePauseMenuAbility</a>
   </tr>
   <tr>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/GetPlayerRadioStation">GetPlayerRadioStation</a> </td>
     <td> <a href="url"></a> </td>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerGameSpeed">SetPlayerGameSpeed</a> </td>
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerAction">TogglePlayerAction</a>
   </tr>
   <tr>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/GetPlayerResolution">GetPlayerResolution</a> </td>
     <td> <a href="url"></a> </td>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerHUDComponentColour">SetPlayerHUDComponentColour</a> </td>
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerDriveOnWater">TogglePlayerDriveOnWater</a>
   </tr>
   <tr>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/GetPlayerVehicleBlips">GetPlayerVehicleBlips</a> </td>
     <td> <a href="url"></a> </td>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerNoReload">SetPlayerNoReload</a> </td>
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerFrozen">TogglePlayerFrozen</a>
   </tr>
   <tr>
     <td></td>
     <td></td>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerPedAnims">SetPlayerPedAnims</a> </td>
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerSwitchReload">TogglePlayerSwitchReload</a>
   </tr>
   <tr>
     <td></td>
     <td></td>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerJetpackHeight">SetPlayerJetpackHeight</a> </td>
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerInfiniteRun">TogglePlayerInfiniteRun</a>
   </tr>
   <tr>
     <td></td>
     <td></td>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerCheckpointEx">SetPlayerCheckpointEx</a> </td>
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerVehicleBlips">TogglePlayerVehicleBlips</a>
   </tr>
     <tr>
   	<td></td>
   	<td></td>
   	<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerCheckpointEx">SetPlayerCheckpointColour</a>
+  	<td></td>
   </tr>
   <tr>
     <td></td>
     <td></td>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetRadioStationForPlayer">SetRadioStationForPlayer</a> </td>
+    <td></td>
   </tr>
 
   <tr>
   	<td></td>
   	<td></td>
   	<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerRaceCheckpointEx">SetPlayerRaceCheckpointEx</a>
+  	<td></td>
   </tr>
   <tr>
   	<td></td>
   	<td></td>
   	<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerRaceCheckpointColour">SetPlayerRaceCheckpointColour</a>
+  	<td></td>
   </tr>
 
    <tr>
   	<td></td>
   	<td></td>
   	<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetWaveHeightForPlayer">SetWaveHeightForPlayer</a>
+  	<td></td>
   </tr>
    <tr>
   	<td></td>
   	<td></td>
   	<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetWaveHeightForAll">SetWaveHeightForAll</a>
+  	<td></td>
   </tr>
+
 </table>
 
 ## Callbacks
