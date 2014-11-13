@@ -1,0 +1,39 @@
+<table>
+  <tr>
+    <th>ID</th>
+    <th>Define</th>
+  </tr>
+  <tr>
+    <td>0</td>
+    <td>PLAYER_ACTION_ALL</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>PLAYER_ACTION_SPRINT</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>PLAYER_ACTION_ENTER_CAR</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>PLAYER_ACTION_CROUCH</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>PLAYER_ACTION_FIRE_WEAPON</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>PLAYER_ACTION_UNKOWN</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>PLAYER_ACTION_SWITCH_WEAPON</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td>PLAYER_ACTION_JUMP</td>
+  </tr>
+
+</table>
