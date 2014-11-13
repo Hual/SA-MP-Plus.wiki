@@ -1,0 +1,23 @@
+<table>
+  <tr>
+    <th>ID</th>
+    <th>Define</th>
+  </tr>
+  <tr>
+    <td>247</td>
+    <td>STUNT_TYPE_TWO_WHEELS</td>
+  </tr>
+  <tr>
+    <td>173</td>
+    <td>STUNT_TYPE_INSANE</td>
+  </tr>
+  <tr>
+    <td>117</td>
+    <td>STUNT_TYPE_WHEELIE</td>
+  </tr>
+  <tr>
+    <td>233</td>
+    <td>STUNT_TYPE_STOPPIE</td>
+  </tr>
+
+</table>
