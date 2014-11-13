@@ -8,4 +8,4 @@
      
 * [Useful Scripting Resources](https://github.com/KingHual/SA-MP-Plus/wiki/Scripting#useful-scripting-resources)
 * [Functions](https://github.com/KingHual/SA-MP-Plus/wiki/Scripting#functions)
-
+* [Callbacks](https://github.com/KingHual/SA-MP-Plus/wiki/Scripting#callbacks)
