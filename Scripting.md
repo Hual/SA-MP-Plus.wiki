@@ -8,7 +8,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/Pause-Menu-IDs">Pause Menus</a></td>
-    <td>Player Actions</td>
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/Player-Action-IDs">Player Actions</a></td>
     <td>Stunt Types</td>
     <td></td>
   </tr>
