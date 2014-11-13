@@ -73,4 +73,9 @@
     <td></td>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerCheckpointEx">SetPlayerCheckpointEx</a> </td>
   </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetRadioStationForPlayer">SetRadioStationForPlayer</a> </td>
+  </tr>
 </table>
