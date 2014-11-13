@@ -1,6 +1,8 @@
 # SetPlayerJetpackHeight
 _Sets the max achievable height gain able with a jet pack._
 
+<img src="http://i.imgur.com/6q9ud44.png" alt="tip"/> Default value is 100.00
+
 ***
 
 ## Parameters
