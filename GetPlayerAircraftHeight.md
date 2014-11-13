@@ -21,13 +21,22 @@ The player's id.
 
 CMD:getmaxheight(playerid, params[])
 {
-	new string[128];
+	//If the player has the SA-MP+ plugin installed
+	if(IsUsingSAMPP(playerid))
+	{
+	    new string[128];
 
-	format(string, sizeof(string), "The max gain able height with an aircraft is: %f", GetPlayerAircraftHeight(playerid));
+	    format(string, sizeof(string), "The max gain able height with an aircraft is: %f", GetPlayerAircraftHeight(playerid));
 
-	SendClientMessage(playerid, -1, string);
+	    SendClientMessage(playerid, -1, string);
 
-	return 1;
+	}
+	else
+	{
+		SendClientMessage(playerid, -1, "You need the SA-MP+ plugin");
+	}
+
+    return 1;
 }
 ```
 **See also**
