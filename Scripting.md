@@ -26,9 +26,10 @@
   </tr>
 </table>
 
+## Functions
+
 <img width="12" height="12" src="http://i.imgur.com/qoA6fyi.png" alt="Note" /> Some examples require [sscanf](http://forum.sa-mp.com/showthread.php?t=120356) and [ZCMD](http://forum.sa-mp.com/showthread.php?t=91354).
 
-## Functions
 <table>
   <tr>
     <th>G</th>
