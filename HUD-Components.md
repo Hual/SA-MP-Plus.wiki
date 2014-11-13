@@ -1,11 +1,43 @@
-```
-HUD_COMPONENT_ALL
-HUD_COMPONENT_AMMO
-HUD_COMPONENT_WEAPON
-HUD_COMPONENT_HEALTH
-HUD_COMPONENT_BREATH
-HUD_COMPONENT_ARMOUR
-HUD_COMPONENT_MINIMAP
-HUD_COMPONENT_CROSSHAIR
-HUD_COMPONENT_MONEY
-```
+<table>
+  <tr>
+    <th>ID</th>
+    <th>Define</th>
+  </tr>
+  <tr>
+    <td>0</td>
+    <td>HUD_COMPONENT_ALL</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>HUD_COMPONENT_AMMO</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>HUD_COMPONENT_WEAPON</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>HUD_COMPONENT_HEALTH</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>HUD_COMPONENT_BREATH</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>HUD_COMPONENT_ARMOUR</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>HUD_COMPONENT_MINIMAP</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td>HUD_COMPONENT_CROSSHAIR</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td>HUD_COMPONENT_MONEY</td>
+  </tr>
+
+</table>
