@@ -22,6 +22,7 @@ The [station id](https://github.com/KingHual/SA-MP-Plus/wiki/Radio-Stations).
 
 ### Usage
 ```pawn
+
 CMD:setradio(playerid, params[])
 {
 	new stationId, targetid;
@@ -36,6 +37,8 @@ CMD:setradio(playerid, params[])
 
 	//Set the player's radio station
 	SetRadioStationForPlayer(targetid, stationId);
+
+	SendClientMessage(playerid, -1, "The requested player's radio station has been changed successfully");
 
 	return 1;
 }
