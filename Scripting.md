@@ -1,9 +1,30 @@
 ### Useful Scripting Resources
-| IDs            	| Player         	| Stunts      	| Colours     	|
-|----------------	|----------------	|-------------	|-------------	|
-| Pause IDs      	| Player Actions 	| Stunt Types 	| HUD Colours 	|
-| Radio Stations 	|                	|             	|             	|
-| HUD Components 	|                	|             	|             	|
+<table>
+  <tr>
+    <th>IDs</th>
+    <th>Player</th>
+    <th>Stunts</th>
+    <th>Colours</th>
+  </tr>
+  <tr>
+    <td>Pause Menus</td>
+    <td>Player Actions</td>
+    <td>Stunt Types</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/Radio-Stations">Radio Stations</a></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/HUD-Components">HUD Components</a></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
 
 ## Functions
 <table>
