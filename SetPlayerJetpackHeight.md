@@ -1,0 +1,46 @@
+# SetPlayerJetpackHeight
+_Sets the max achievable height gain able with a jet pack._
+
+***
+
+## Parameters
+
+```pawn 
+playerid
+```
+The player's id.
+
+```pawn 
+float:height
+```
+The new height limit.
+
+## Returns
+```pawn
+    0 if player is not connected
+```
+
+### Usage
+```pawn
+
+CMD:setmaxheight(playerid, params[])
+{
+	new Float:height;
+	//If the entered parameters are incorrect, show him a message displaying the correct ones
+	if(sscanf(params, "f", height)) return SendClientMessage(playerid, -1, "Correct usage: /setmaxheight height");
+
+	//Set the max gainable height with a jetpack
+	SetPlayerJetpackHeight(playerid, height);
+
+	SendClientMessage(playerid, -1, "New max height set!");
+
+	return 1;
+}
+```
+**See also**
+
+[GetPlayerJetpackHeight](https://github.com/KingHual/SA-MP-Plus/wiki/GetPlayerJetpackHeight)
+
+[GetPlayerAircraftHeight](https://github.com/KingHual/SA-MP-Plus/wiki/GetPlayerAircraftHeight)
+
+[SetPlayerAircraftHeight](https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerAircraftHeight)
