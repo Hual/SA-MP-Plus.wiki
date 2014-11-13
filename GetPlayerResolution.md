@@ -21,15 +21,23 @@ The player's id.
 
 CMD:getresolution(playerid, params[])
 {
-	new string[128];
+	//If the player has the SA-MP+ plugin installed
+	if(IsUsingSAMPP(playerid))
+	{
+		new string[128];
 
-	new X, Y;
+		new X, Y;
 
-	GetPlayerResolution(playerid, X, Y);
+		GetPlayerResolution(playerid, X, Y);
 
-	format(string, sizeof(string), "Your resolution is: %d x %d", X, Y);
+		format(string, sizeof(string), "Your resolution is: %d x %d", X, Y);
 
-	SendClientMessage(playerid, -1, string);
+		SendClientMessage(playerid, -1, string);
+	}
+	else
+	{
+		SendClientMessage(playerid, -1, "You need the SA-MP+ plugin");
+	}
 
 	return 1;
 }
