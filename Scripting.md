@@ -5,21 +5,25 @@
     <th>Player</th>
     <th>Stunts</th>
     <th>Colours</th>
+    <th>Other</th>
   </tr>
   <tr>
     <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/Pause-Menu-IDs">Pause Menus</a></td>
     <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/Player-Action-IDs">Player Actions</a></td>
     <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/Stunt-Type-IDs">Stunt Types</a></td>
     <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/HUD-Colours">HUD Colours</a></td>
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/Mouse-Buttons">Mouse Buttons</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/Radio-Stations">Radio Stations</a></td>
     <td></td>
     <td></td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/HUD-Components">HUD Components</a></td>
+    <td></td>
     <td></td>
     <td></td>
     <td></td>
