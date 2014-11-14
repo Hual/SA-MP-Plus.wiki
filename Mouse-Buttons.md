@@ -1,0 +1,19 @@
+<table>
+	<tr>
+		<th>ID</th>
+		<th>Define</th>
+	</tr>
+
+	<tr>
+		<td>0</td>
+		<td>MOUSE_LEFT_CLICK</td>
+	</tr>
+	<tr>
+		<td>1</td>
+		<td>MOUSE_RIGHT_CLICK</td>
+	</tr>
+	<tr>
+		<td>2</td>
+		<td>MOUSE_MIDDLE_CLICK</td>
+	</tr>
+</table>
