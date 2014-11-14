@@ -187,4 +187,8 @@
 		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerClick">OnPlayerClick</td></a>
 		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerChangeRadioStation">OnPlayerChangeRadioStation</td></a>
 	</tr>
+	<tr>
+		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerDrinkSprunk">OnPlayerDrinkSprunk</td></a>
+		<td> </td>
+	</tr>
 </table>
