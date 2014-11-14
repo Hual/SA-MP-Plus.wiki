@@ -1,5 +1,5 @@
 # TogglePauseMenuAbility
-_Allows or denies access to the <a href="https://github.com/KingHual/SA-MP-Plus/wiki/Images#main-menu" target="_blank">main menu</a>_
+_Allows or denies access to the <a href="https://github.com/KingHual/SA-MP-Plus/wiki/Images#pause-menu" target="_blank">pause menu</a>_
 
 <img width="12" height="12" src="http://i.imgur.com/qoA6fyi.png" alt="Note" /> If a player tries to enter the main menu while he/she has no permission to, the mouse will stop working.
 
