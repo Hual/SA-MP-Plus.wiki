@@ -1,5 +1,5 @@
 # OnPlayerClosePauseMenu
-_Gets called when a player closes the [main menu](https://github.com/KingHual/SA-MP-Plus/wiki/Images#main-menu)_
+_Gets called when a player closes the <a href="https://github.com/KingHual/SA-MP-Plus/wiki/Images#main-menu" target="_blank">main menu</a>_
 
 ***
 
