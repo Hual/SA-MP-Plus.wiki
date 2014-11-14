@@ -1,5 +1,5 @@
 # OnPlayerDrinkSprunk
-_Gets called when a player drinks from a vending machine_
+_Gets called when a player drinks from a <a href="https://github.com/KingHual/SA-MP-Plus/wiki/Images#vending-machine" target="_blank">vending machine</a>_
 
 <img width="12" height="12" src="http://i.imgur.com/qoA6fyi.png" alt="Note" /> This callback gets called before the player's health is increased.
 
