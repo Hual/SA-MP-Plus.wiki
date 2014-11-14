@@ -32,6 +32,7 @@ The Y-coordinate of the cursor at the time of the click
 
 public OnPlayerClick(playerid, type, X, Y)
 {
+	new vehId = GetPlayerVehicleID(playerid);
 
 	if(IsPlayerInAnyVehicle(playerid))
 	{
@@ -41,15 +42,24 @@ public OnPlayerClick(playerid, type, X, Y)
 			case MOUSE_LEFT_CLICK:
 			{
 				//Add nitrous
-				AddVehicleComponent(GetPlayerVehicleID(playerid), 1010);
+				AddVehicleComponent(vehId, 1010);
 				SendClientMessage(playerid, -1, "NOS Added!");
 			}
 			//if the player clicked the right mouse button
 			case MOUSE_RIGHT_CLICK:
 			{
 				//Fix the vehicle
-				RepairVehicle(GetPlayerVehicleID(playerid));
+				RepairVehicle(vehId);
 				SendClientMessage(playerid, -1, "Vehicle Repaired!");
+			}
+			//if the player clicked the middle mouse button
+			case MOUSE_MIDDLE_CLICK:
+			{
+				//Flip the vehicle
+				new Float:angle;
+	            GetVehicleZAngle(vehId, angle);
+	            SetVehicleZAngle(vehId, angle);
+				SendClientMessage(playerid, -1, "Vehicle flipped!");
 			}
 		}
 	}
