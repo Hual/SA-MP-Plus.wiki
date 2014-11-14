@@ -1,5 +1,5 @@
 # OnPlayerOpenPauseMenu
-_Gets called when a player opens the <a href="https://github.com/KingHual/SA-MP-Plus/wiki/Images#main-menu" target="_blank">main menu</a>_
+_Gets called when a player opens the <a href="https://github.com/KingHual/SA-MP-Plus/wiki/Images#pause-menu" target="_blank">pause menu</a>_
 
 ***
 
