@@ -1,3 +1,3 @@
-## Main Menu
+## Pause Menu
 
-![Main Menu](http://i.imgur.com/yacXK2h.png)
+![Pause Menu](http://i.imgur.com/yacXK2h.png)
