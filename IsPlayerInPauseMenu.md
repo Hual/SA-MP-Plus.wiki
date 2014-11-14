@@ -1,4 +1,4 @@
-# OnPlayerOpenPauseMenu
+# IsPlayerInPauseMenu
 _Returns whether the player is in the <a href="https://github.com/KingHual/SA-MP-Plus/wiki/Images#main-menu" target="_blank">main menu</a> or not_
 
 ***
