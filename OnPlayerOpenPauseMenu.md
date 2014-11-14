@@ -19,7 +19,7 @@ public OnPlayerOpenPauseMenu(playerid)
 	new name[24], string[128];
 	GetPlayerName(playerid, name, sizeof(name));
 
-	format(string, sizeof(string), "%s went to the main menu");
+	format(string, sizeof(string), "%s went to the main menu", name);
 	SendClientMessageToAll(-1, string);
 }
 ```
