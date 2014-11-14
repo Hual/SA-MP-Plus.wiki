@@ -40,7 +40,7 @@ CMD:togglepause(playerid, params[])
 ```
 **See also**
 
-[IsPlayerInPauseMenu](https://github.com/KingHual/SA-MP-Plus/wiki/https://github.com/KingHual/SA-MP-Plus/wiki/IsPlayerInPauseMenu)
+[IsPlayerInPauseMenu](https://github.com/KingHual/SA-MP-Plus/wiki/IsPlayerInPauseMenu)
 
 _Callbacks_
 
