@@ -18,6 +18,6 @@ The player's id.
 
 public OnPlayerDrinkSprunk(playerid)
 {
-	SendClientMessage(playerid, -1, "You've drank from a vending machine!");
+	SendClientMessage(playerid, -1, "You drank from a vending machine!");
 }
 ```
