@@ -26,7 +26,7 @@ The [station id](https://github.com/KingHual/SA-MP-Plus/wiki/Radio-Stations).
 CMD:setradio(playerid, params[])
 {
 	//If the player has the SA-MP+ plugin installed
-	if(IsUsingSAMPP(playerdid))
+	if(IsUsingSAMPP(playerid))
 	{
 		new stationId, targetid;
 		//If the player entered the wrong parameters, send him a message with the correct ones
