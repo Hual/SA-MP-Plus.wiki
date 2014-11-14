@@ -1,3 +1,5 @@
+**[Home](https://github.com/KingHual/SA-MP-Plus/wiki)**
+
 **Getting Started**
      
 **[Installing SA-MP+](https://github.com/KingHual/SA-MP-Plus/wiki/Installing-SA-MP-)**
