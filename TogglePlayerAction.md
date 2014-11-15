@@ -62,10 +62,3 @@ CMD:togglejump(playerid, params[])
 
 [TogglePlayerDriveOnWater](https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerDriveOnWater)
 
-[TogglePlayerFrozen](https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerFrozen)
-
-[TogglePlayerSwitchReload](https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerSwitchReload)
-
-[TogglePlayerInfiniteRun](https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerInfiniteRun)
-
-[TogglePlayerVehicleBlips](https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerVehicleBlips)
