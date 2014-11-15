@@ -42,6 +42,10 @@ CMD:togglepause(playerid, params[])
 
 [IsPlayerInPauseMenu](https://github.com/KingHual/SA-MP-Plus/wiki/IsPlayerInPauseMenu)
 
+[TogglePlayerFrozen](https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerFrozen)
+
+[TogglePlayerSwitchReload](https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerSwitchReload)
+
 _Callbacks_
 
 [OnPlayerOpenPauseMenu](https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerOpenPauseMenu)
