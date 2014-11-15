@@ -19,6 +19,11 @@ Whether to allow access or not.
 
 Can be ```true``` or ```false```.
 
+## Returns
+```pawn
+    0 if the player is not connected
+```
+
 ### Usage
 ```pawn
 
