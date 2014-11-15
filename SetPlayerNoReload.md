@@ -43,6 +43,7 @@ CMD:noreload(playerid, params[])
 			//saying no-reload is now turned off
 			SetPlayerNoReload(playerid, false);
 			SendClientMessage(playerid, -1, "No-reload mode set to OFF");
+			noReload[playerid] = false;
 		}
 		//If no-reload mode is not enabled
 		else 
@@ -64,4 +65,5 @@ CMD:noreload(playerid, params[])
 	}
 	return 1;
 }
+
 ```
