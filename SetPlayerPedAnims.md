@@ -1,5 +1,5 @@
 # SetPlayerPedAnims
-_Sets a player's animation set to the default ones(CJ's animation set)_
+_Sets a player's animation set to the skin's default ones_
 
 ***
 
@@ -13,7 +13,7 @@ The player's id.
 ```pawn
 bool:Toggle
 ```
-Whether you want the player to use the default animation set or not.
+Whether you want the player to use the skin's default animation set or not.
 
 Can be either ```true``` or ```false```.
 
@@ -36,7 +36,7 @@ CMD:defaultanims(playerid, params[])
 		//If the player is already using the default animation set
 		if(defaultAnim[playerid])
 		{
-			SendClientMessage(playerid, -1, "You are no longer using CJ's animation set");
+			SendClientMessage(playerid, -1, "You are now using CJ's animation set");
 
 			SetPlayerPedAnims(playerid, false);
 
@@ -45,7 +45,7 @@ CMD:defaultanims(playerid, params[])
 		//If not
 		else
 		{
-			SendClientMessage(playerid, -1, "You are now using CJ's animation set");
+			SendClientMessage(playerid, -1, "You are now using your skin's animation set");
 
 			SetPlayerPedAnims(playerid, true);
 
