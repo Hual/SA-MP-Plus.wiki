@@ -26,13 +26,13 @@ Can be either ```true``` or ```false```.
 ### Usage
 ```pawn
 
-new bool:defaultAnim[MAX_PLAYERS];
-
 CMD:defaultanims(playerid, params[])
 {
 	//If the player has SA-MP+ installed
 	if(IsUsingSAMPP(playerid))
 	{
+		static bool:defaultAnim[MAX_PLAYERS];
+
 		//If the player is already using the default animation set
 		if(defaultAnim[playerid])
 		{
