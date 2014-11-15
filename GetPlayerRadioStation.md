@@ -13,7 +13,7 @@ The player's id.
 
 ## Returns
 ```pawn
-    0 if player is not in a vehicle
+    0 if the player is not in a vehicle
 ```
 Else
 ```pawn
