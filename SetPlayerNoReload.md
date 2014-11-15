@@ -36,7 +36,6 @@ CMD:noreload(playerid, params[])
 	//If the player has the SA-MP+ plugin installed
 	if(IsUsingSAMPP(playerid))
 	{
-
 		//If player already has no-reload mode enabled
 		if(noReload[playerid])
 		{
