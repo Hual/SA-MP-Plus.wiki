@@ -13,12 +13,6 @@ playerid
 ```
 The player's id.
 
-```pawn
-actionid
-```
-
-The [action](https://github.com/KingHual/SA-MP-Plus/wiki/Player-Action-IDs) id.
-
 ```pawn 
 bool:toggle
 ```
@@ -46,7 +40,7 @@ CMD:driveonwater(playerid, params[])
 		{
 			SendClientMessage(playerid, -1, "You can no longer drive on water");
 
-			TogglePlayerDriveOnWater(playerid, 0);
+			TogglePlayerDriveOnWater(playerid, false);
 
 			driveOnWater[playerid] = false;
 		}
@@ -55,7 +49,7 @@ CMD:driveonwater(playerid, params[])
 		{
 			SendClientMessage(playerid, -1, "You can now drive on water");
 
-			TogglePlayerDriveOnWater(playerid, 1);
+			TogglePlayerDriveOnWater(playerid, true);
 
 			driveOnWater[playerid] = true;
 		}
