@@ -1,5 +1,5 @@
 # OnPlayerChangeRadioStation
-_Gets called when a player's [radio station](https://github.com/KingHual/SA-MP-Plus/wiki/Radio-Stations) changes_
+_Gets called when a player's radio station changes_
 
 
 ***
