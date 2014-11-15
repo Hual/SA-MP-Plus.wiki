@@ -35,7 +35,7 @@ CMD:togglejump(playerid, params[])
 	if(!IsPlayerConnected(targetid)) return SendClientMessage(playerid, -1, "The requested player is not connected");
 	if(!IsUsingSAMPP(targetid)) return SendClientMessage(playerid, -1, "The requested player doesn't have the SA-MP+ plugin installed");
 
-	TogglePlayerAction(playerid, PLAYER_ACTION_JUMP , toggle);
+	TogglePlayerAction(targetid, PLAYER_ACTION_JUMP , toggle);
 
 	if(!toggle)
 	{
