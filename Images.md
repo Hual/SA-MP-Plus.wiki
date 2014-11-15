@@ -8,4 +8,4 @@
 
 ## Driving on Water
 
-![Driving on Water](http://i.imgur.com/U8CM6z3.png)
+![Driving on Water](http://i.imgur.com/uniPzQW.png)
