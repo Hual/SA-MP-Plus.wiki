@@ -21,7 +21,7 @@ Can be either ```true``` or ```false```.
 
 ## Returns
 ```pawn
-    0 if player is not connected
+    0 if the player is not connected
 ```
 
 ### Usage
