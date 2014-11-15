@@ -29,12 +29,13 @@ Can be either ```true``` or ```false```.
 ### Usage
 ```pawn
 
+new bool:noReload[MAX_PLAYERS];
+
 CMD:noreload(playerid, params[])
 {
 	//If the player has the SA-MP+ plugin installed
 	if(IsUsingSAMPP(playerid))
 	{
-		static bool:noReload[MAX_PLAYERS];
 
 		//If player already has no-reload mode enabled
 		if(noReload[playerid])
