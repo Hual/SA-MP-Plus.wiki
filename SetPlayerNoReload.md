@@ -3,7 +3,7 @@ _Allows a player to continuously shoot without reloading_
 
 <img width="12" height="12" src="http://i.imgur.com/qoA6fyi.png" alt="Note" /> This function does not freeze the player's ammo.
 
-<img width="12" height="12" src="http://i.imgur.com/qoA6fyi.png" alt="Note" /> If the player's ammo runs out, it'll decrease until negative 17. When that happens, the player's weapon will disappear.
+<img width="12" height="12" src="http://i.imgur.com/qoA6fyi.png" alt="Note" /> If the player's ammo runs out, it'll decrease until the ammo is equal to the amount of bullets(in negative). When that happens, the player's weapon will disappear.
 
 ***
 
