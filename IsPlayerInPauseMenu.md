@@ -11,6 +11,15 @@ playerid
 The player's id.
 
 
+## Returns
+```pawn
+    0 if the player is not in the pause menu
+```
+
+```pawn
+    1 if the player is in the pause menu
+```
+
 ### Usage
 ```pawn
 
