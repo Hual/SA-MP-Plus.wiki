@@ -1,6 +1,7 @@
 # OnPlayerResolutionChange
 _Gets called when a player's resolution changes_
 
+<img width="12" height="12" src="http://i.imgur.com/qoA6fyi.png" alt="Note" /> This callback gets called once when a player joins.
 
 ***
 
