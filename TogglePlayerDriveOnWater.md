@@ -1,6 +1,8 @@
 # TogglePlayerDriveOnWater
 _Allows or denies a player from <a href="https://github.com/KingHual/SA-MP-Plus/wiki/Images#driving-on-water" target="_blank">driving on water</a>_
 
+<img width="12" height="12" src="http://i.imgur.com/qoA6fyi.png" alt="Note" /> This function only works for cars.
+
 
 ***
 
