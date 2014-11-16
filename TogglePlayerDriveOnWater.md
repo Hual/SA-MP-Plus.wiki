@@ -28,13 +28,13 @@ Can be ```true``` or ```false```.
 ### Usage
 ```pawn
 
-new bool:driveOnWater[MAX_PLAYERS];
-
 CMD:driveonwater(playerid, params[])
 {
 	//If the player has SA-MP+ installed
 	if(IsUsingSAMPP(playerid))
 	{
+		static bool:driveOnWater[MAX_PLAYERS];
+
 		//If the player can already drive on water
 		if(driveOnWater[playerid])
 		{
