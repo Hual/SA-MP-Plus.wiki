@@ -31,7 +31,6 @@ CMD:toggleswitch(playerid, params[])
 	//If the player has the SA-MP+ plugin installed
 	if(IsUsingSAMPP(playerid))
 	{
-
 		static bool:switchEnabled[MAX_PLAYERS];
 
 		//If the player's gun will already reload after switching guns
