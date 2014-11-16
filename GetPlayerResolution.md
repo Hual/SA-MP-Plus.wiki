@@ -11,6 +11,18 @@ playerid
 ```
 The player's id.
 
+```pawn
+X
+```
+
+A variable that'll hold the amount of horizontal pixels(width).
+
+```pawn
+Y
+```
+
+A variable that'll hold the amount of vertical pixels(height).
+
 ## Returns
 ```pawn
     1 on all occasions
