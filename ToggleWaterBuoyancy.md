@@ -1,6 +1,7 @@
 # ToggleWaterBuoyancy
 _Allows or denies water physics from affecting the player_
 
+<img width="12" height="12" src="http://i.imgur.com/qoA6fyi.png" alt="Note" /> This function will not work for vehicles.
 
 ***
 
