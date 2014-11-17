@@ -14,7 +14,7 @@ The player's id.
 ```pawn 
 bool:toggle
 ```
-Whether to allow the player to move or not.
+Whether to allow the player to have infinite oxygen or not.
 
 Can be ```true``` or ```false```.
 
