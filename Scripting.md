@@ -121,44 +121,54 @@
 	</tr>
 	<tr>
 
-  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleHUDComponentForPlayer">ToggleHUDComponentForPlayer</a>
+  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleHUDComponentForPlayer">ToggleHUDComponentForPlayer</a></td>
   
   	</tr>
    	<tr>
 
-  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePauseMenuAbility">TogglePauseMenuAbility</a>
+  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePauseMenuAbility">TogglePauseMenuAbility</a></td>
   
  	</tr>
    	<tr>
 
-  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerAction">TogglePlayerAction</a>
+  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerAction">TogglePlayerAction</a></td>
   
   	</tr>
    	<tr>
 
-  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerDriveOnWater">TogglePlayerDriveOnWater</a>
+  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerDriveOnWater">TogglePlayerDriveOnWater</a></td>
   
   	</tr>
    	<tr>
 
-  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerFrozen">TogglePlayerFrozen</a>
+  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerFrozen">TogglePlayerFrozen</a></td>
   
   	</tr>
    	<tr>
 
-  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerSwitchReload">TogglePlayerSwitchReload</a>
+  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerSwitchReload">TogglePlayerSwitchReload</a></td>
   
   	</tr>
    	<tr>
 
-  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerInfiniteRun">TogglePlayerInfiniteRun</a>
+  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerInfiniteRun">TogglePlayerInfiniteRun</a></td>
   
  	</tr>
    	<tr>
 
-  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerVehicleBlips">TogglePlayerVehicleBlips</a>
+  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerVehicleBlips">TogglePlayerVehicleBlips</a></td>
   
-  	</tr>
+  </tr>
+  <tr>
+
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerInfiniteOxygen">TogglePlayerInfiniteOxygen</a></td>
+
+  </tr>
+  <tr>
+
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleWaterBuoyancy">ToggleWaterBuoyancy</a></td>
+
+  </tr>
 </table>
 
 ## Callbacks
