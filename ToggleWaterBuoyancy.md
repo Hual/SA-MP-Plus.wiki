@@ -1,4 +1,4 @@
-# TogglePlayerInfiniteOxygen
+# ToggleWaterBuoyancy
 _Allows or denies water physics from affecting the player_
 
 
