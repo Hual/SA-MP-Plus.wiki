@@ -41,3 +41,5 @@
   </tr>
 
 </table>
+
+_For an illustrative picture, please click [here](https://github.com/KingHual/SA-MP-Plus/wiki/Images#hud-components)_
