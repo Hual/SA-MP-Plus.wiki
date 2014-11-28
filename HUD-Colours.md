@@ -30,7 +30,7 @@
 	</tr>
 	<tr>
 		<td>6</td>
-		<td>HUD_COLOU_WANTED_LEVEL</td>
+		<td>HUD_COLOUR_WANTED_LEVEL</td>
 	</tr>
 	<tr>
 		<td>7</td>
