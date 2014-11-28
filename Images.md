@@ -9,3 +9,7 @@
 ## Driving on Water
 
 ![Driving on Water](http://i.imgur.com/uniPzQW.png)
+
+##HUD Components
+
+![HUD Components](http://i.imgur.com/goJRuTY.png)
