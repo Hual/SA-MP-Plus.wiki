@@ -64,7 +64,7 @@ CMD:driveonwater(playerid, params[])
 ```
 **See Also**
 
-[TogglePlayerSwitchReload](https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerSwitchReload)
+[ToggleWaterBuoyancy](https://github.com/KingHual/SA-MP-Plus/wiki/ToggleWaterBuoyancy)
 
 [TogglePlayerVehicleBlips](https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerVehicleBlips)
 
