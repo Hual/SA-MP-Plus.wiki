@@ -1,18 +1,46 @@
-### ToggleHUDComponentForPlayer(playerid, componentid, bool:toggle);
-Enables or disables a HUD (Heads-on-Display) Component for a specific player.
+# ToggleHUDComponentForPlayer
+_Shows or hides a HUD(heads-up display) [component](https://github.com/KingHual/SA-MP-Plus/wiki/HUD-Components) for a player._
 
-**Parameters:**
-* playerid : Player ID To enable/disable the HUD Component.
-* componentid : The [HUD Component](https://github.com/KingHual/SA-MP-Plus/wiki/HUD_Components)
-* bool:toggle : Boolean/Integer to toggle the HUD Component. (1/true to Enable, 0/false to Disable)
+***
 
-**Return Values:**
-* Returns 0 if player doesn't exist.
+## Parameters
 
-**Example Usage :**
+```pawn 
+playerid
+```
+The player's id.
+
+```pawn 
+componentid
+```
+The [HUD Component ID](https://github.com/KingHual/SA-MP-Plus/wiki/HUD-Components).
+
+```pawn 
+bool:toggle
+```
+Whether to show it or not.
+
+Can be ```true``` or ```false```.
+
+## Returns
 ```pawn
+    0 if the player is not connected
+```
+
+### Usage
+```pawn
+
 public OnPlayerSpawn(playerid)
 {
+	//Hide the minimap for the player
 	ToggleHUDComponentForPlayer(playerid, HUD_COMPONENT_MINIMAP, false);
 }
+
 ```
+**See also**
+
+[IsPlayerInPauseMenu](https://github.com/KingHual/SA-MP-Plus/wiki/IsPlayerInPauseMenu)
+
+[TogglePlayerFrozen](https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerFrozen)
+
+[TogglePlayerSwitchReload](https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerSwitchReload)
