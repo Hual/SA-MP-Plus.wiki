@@ -3,7 +3,7 @@
 Here we'll show you how to install SA-MP+ and get going!
 
 ### Automatically
-Download the installer by clicking [here](https://github.com/KingHual/SA-MP-Plus/blob/master/Build/Release/sampp-v1.0.exe?raw=true) and follow the steps provided by the installer.
+Download the installer by clicking [here](https://github.com/KingHual/SA-MP-Plus/blob/master/Build/Release/sampp-installer.exe?raw=true) and follow the steps provided by the installer.
 
 ### Manually
 
