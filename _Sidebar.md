@@ -2,9 +2,9 @@
 
 **Getting Started**
      
-**[Installing SA-MP+](https://github.com/KingHual/SA-MP-Plus/wiki/Installing-SA-MP-)**
-  * [Installing](https://github.com/KingHual/SA-MP-Plus/wiki/Installing-SA-MP-#installation)
-  * [Connecting to SA-MP+ Servers](https://github.com/KingHual/SA-MP-Plus/wiki/Installing-SA-MP-#connecting-to-sa-mp-servers)
+**[Installing SA-MP+](https://github.com/KingHual/SA-MP-Plus/wiki/Installing-SA-MP-Plus)**
+  * [Installing](https://github.com/KingHual/SA-MP-Plus/wiki/Installing-SA-MP-Plus#installation)
+  * [Connecting to SA-MP+ Servers](https://github.com/KingHual/SA-MP-Plus/wiki/Installing-SA-MP-Plus#connecting-to-sa-mp-servers)
      
 **[Scripting](https://github.com/KingHual/SA-MP-Plus/wiki/Scripting)**
      
