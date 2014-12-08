@@ -13,7 +13,7 @@ The player's id.
 ```pawn 
 bool:toggle
 ```
-Whether to allow access or not.
+Whether to enable it or not.
 
 Can be ```true``` or ```false```.
 
