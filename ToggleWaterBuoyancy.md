@@ -15,7 +15,7 @@ The player's id.
 ```pawn 
 bool:toggle
 ```
-Whether to allow the player to move or not.
+Whether to allow the water physics to take effect or not.
 
 Can be ```true``` or ```false```.
 
