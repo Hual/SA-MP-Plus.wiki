@@ -1,5 +1,5 @@
 # SetPlayerAircraftHeight
-_Sets the max achievable height gain able with an aircraft._
+_Sets the max achievable height gainable with an aircraft._
 
 <img src="http://i.imgur.com/6q9ud44.png" alt="tip"/> Default value is 800.00
 
