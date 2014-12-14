@@ -1,5 +1,5 @@
 # GetPlayerJetpackHeight
-_Returns the max achievable height gain able with a jet pack._
+_Returns the max achievable height gainable with a jet pack._
 
 ***
 
