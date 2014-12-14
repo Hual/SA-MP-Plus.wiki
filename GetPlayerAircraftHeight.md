@@ -1,5 +1,5 @@
 # GetPlayerAircraftHeight
-_Returns the max achievable height gain able with an aircraft._
+_Returns the max achievable height gainable with an aircraft._
 
 ***
 
