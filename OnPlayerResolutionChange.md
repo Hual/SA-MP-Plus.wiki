@@ -3,6 +3,8 @@ _Gets called when a player's resolution changes_
 
 <img width="12" height="12" src="http://i.imgur.com/qoA6fyi.png" alt="Note" /> This callback gets called once when a player joins.
 
+<img width="12" height="12" src="http://i.imgur.com/qoA6fyi.png" alt="Note" /> If you use [GetPlayerResolution](https://github.com/KingHual/SA-MP-Plus/wiki/GetPlayerResolution) under this callback, it'll return the player's _old_ resolution(it won't match the X and Y parameters in this callback).
+
 ***
 
 ## Parameters
