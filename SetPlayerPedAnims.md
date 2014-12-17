@@ -65,6 +65,6 @@ CMD:defaultanims(playerid, params[])
 
 [SetPlayerGameSpeed](https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerGameSpeed)
 
-[SetPlayerWaveHeight](https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerWaveHeight)
+[SetWaveHeightForPlayer](https://github.com/KingHual/SA-MP-Plus/wiki/SetWaveHeightForPlayer)
 
 [SetBlurIntensity](https://github.com/KingHual/SA-MP-Plus/wiki/SetBlurIntensity)
