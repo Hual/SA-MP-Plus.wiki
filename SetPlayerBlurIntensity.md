@@ -1,5 +1,5 @@
 # SetPlayerBlurIntensity
-_Sets a player's [blur effect](https://github.com/KingHual/SA-MP-Plus/wiki/Images#modified-blur-intensity) intensity_
+_Sets a player's <a href="https://github.com/KingHual/SA-MP-Plus/wiki/Images#modified-blur-intensity" target="_blank">blur effect</a> intensity_
 
 <img src="http://i.imgur.com/6q9ud44.png" alt="tip"/>To turn off the blur effect, set the intensity to 0
 
