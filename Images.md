@@ -13,3 +13,9 @@
 ##HUD Components
 
 ![HUD Components](http://i.imgur.com/goJRuTY.png)
+
+##Modified Wave Height
+
+![SetWaveHeightForPlayer Demonstration](http://i.imgur.com/BascfrA.jpg)
+
+_Modified waves with the value of 20.00_
