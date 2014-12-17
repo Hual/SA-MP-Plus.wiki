@@ -18,7 +18,7 @@
 
 ![SetWaveHeightForPlayer Demonstration](http://i.imgur.com/BascfrA.jpg)
 
-_Modified waves with the value of 20.00_
+_Modified wave height with the value of 20.00_
 
 ##Modified Blur Intensity
 
