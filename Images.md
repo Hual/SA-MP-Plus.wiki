@@ -25,3 +25,9 @@ _Modified wave height with the value of 20.00_
 ![SetPlayerBlurIntensity Demonstration](http://i.imgur.com/VpcasfW.jpg)
 
 _Modified blur intensity with the value of 100_
+
+##Modified Money Colour
+
+![SetPlayerHUDComponentColour Demonstration](http://i.imgur.com/tpkHPnP.jpg)
+
+_Modified money colour with the hex value of 0xA2E864FF_
