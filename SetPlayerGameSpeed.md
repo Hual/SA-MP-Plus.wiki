@@ -49,7 +49,7 @@ CMD:setgamespeed(playerid, params[])
 
 **See Also**
 
-[SetBlurIntensity](https://github.com/KingHual/SA-MP-Plus/wiki/SetBlurIntensity)
+[SetPlayerBlurIntensity](https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerBlurIntensity)
 
 [SetPlayerPedAnims](https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerPedAnims)
 
