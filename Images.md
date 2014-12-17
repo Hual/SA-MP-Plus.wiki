@@ -19,3 +19,9 @@
 ![SetWaveHeightForPlayer Demonstration](http://i.imgur.com/BascfrA.jpg)
 
 _Modified waves with the value of 20.00_
+
+##Modified Blur Intensity
+
+![SetPlayerBlurIntensity Demonstration](http://i.imgur.com/VpcasfW.jpg)
+
+_Modified blur intensity with the value of 100_
