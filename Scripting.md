@@ -50,7 +50,7 @@ _**Please note**: This Wiki is still under work._
   <tr>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/GetPlayerJetpackHeight">GetPlayerJetpackHeight</a> </td>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/IsUsingSAMPP">IsUsingSAMPP</a> </td>
-    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetBlurIntensity">SetBlurIntensity</a> </td>
+    <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/SetPlayerBlurIntensity">SetPlayerBlurIntensity</a> </td>
   </tr>
   <tr>
     <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/GetPlayerRadioStation">GetPlayerRadioStation</a> </td>
