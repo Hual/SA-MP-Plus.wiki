@@ -171,6 +171,25 @@ _**Please note**: This Wiki is still under work._
     <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleWaterBuoyancy">ToggleWaterBuoyancy</a></td>
 
   </tr>
+
+  <tr>
+
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleUnderwaterEffect">ToggleUnderwaterEffect</a></td>
+
+  </tr>
+
+  <tr>
+
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleNightVision">ToggleNightVision</a></td>
+
+  </tr>
+
+  <tr>
+
+    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleThermalVision">ToggleThermalVision</a></td>
+
+  </tr>
+
 </table>
 
 ## Callbacks
