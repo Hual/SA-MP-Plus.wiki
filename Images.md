@@ -35,3 +35,11 @@ _Modified money colour with the hex value of 0xA2E864FF_
 ##The Underwater Effect
 
 ![ToggleUnderwaterEffect Demonstration](http://i.imgur.com/Vb8xfwe.jpg)
+
+##Night Vision
+
+![ToggleNightVision Demonstration](http://i.imgur.com/54y1gp3.jpg)
+
+##Thermal Vision
+
+![ToggleThermalVision Demonstration](http://i.imgur.com/T82IycX.jpg)
