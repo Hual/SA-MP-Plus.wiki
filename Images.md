@@ -31,3 +31,7 @@ _Modified blur intensity with the value of 100_
 ![SetPlayerHUDComponentColour Demonstration](http://i.imgur.com/tpkHPnP.jpg)
 
 _Modified money colour with the hex value of 0xA2E864FF_
+
+##The Underwater Effect
+
+![ToggleUnderwaterEffect Demonstration](http://i.imgur.com/Vb8xfwe.jpg)
