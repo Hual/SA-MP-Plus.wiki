@@ -1,5 +1,5 @@
 # ToggleUnderwaterEffect
-_Allows or denies the "<a href="https://github.com/KingHual/SA-MP-Plus/wiki/Images#the-underwater-effect" target="_blank">Underwater effect</a>" for a player_
+_Enables or disables the "<a href="https://github.com/KingHual/SA-MP-Plus/wiki/Images#the-underwater-effect" target="_blank">Underwater effect</a>" for a player_
 
 
 ***
