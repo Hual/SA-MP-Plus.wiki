@@ -39,7 +39,7 @@ CMD:freeze(playerid, params[])
 	if(!IsPlayerConnected(targetid)) return SendClientMessage(playerid, -1, "The requested player is not connected");
 	if(!IsUsingSAMPP(targetid)) return SendClientMessage(playerid, -1, "The requested player doesn't have the SA-MP+ plugin installed");
 
-	if(!toggle)
+	if(toggle)
 	{
 		//If the player is already frozen
 		if(frozen[targetid]) return SendClientMessage(playerid, -1, "The requested player is already frozen");
