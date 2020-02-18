@@ -118,112 +118,80 @@ _**Please note**: This Wiki is still under work._
 </table>
 
 <table>
-	<tr>
-		<th>T</th>
-	</tr>
-	<tr>
-
-  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleHUDComponentForPlayer">ToggleHUDComponentForPlayer</a></td>
-  
-  	</tr>
-   	<tr>
-
-  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePauseMenuAbility">TogglePauseMenuAbility</a></td>
-  
- 	</tr>
-   	<tr>
-
-  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerAction">TogglePlayerAction</a></td>
-  
-  	</tr>
-   	<tr>
-
-  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerDriveOnWater">TogglePlayerDriveOnWater</a></td>
-  
-  	</tr>
-   	<tr>
-
-  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerFrozen">TogglePlayerFrozen</a></td>
-  
-  	</tr>
-   	<tr>
-
-  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerSwitchReload">TogglePlayerSwitchReload</a></td>
-  
-  	</tr>
-   	<tr>
-
-  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerInfiniteRun">TogglePlayerInfiniteRun</a></td>
-  
- 	</tr>
-   	<tr>
-
-  		<td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerVehicleBlips">TogglePlayerVehicleBlips</a></td>
-  
-  </tr>
-  <tr>
-
-    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerInfiniteOxygen">TogglePlayerInfiniteOxygen</a></td>
-
-  </tr>
-  <tr>
-
-    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleWaterBuoyancy">ToggleWaterBuoyancy</a></td>
-
-  </tr>
-
-  <tr>
-
-    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleUnderwaterEffect">ToggleUnderwaterEffect</a></td>
-
-  </tr>
-
-  <tr>
-
-    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleNightVision">ToggleNightVision</a></td>
-
-  </tr>
-
-  <tr>
-
-    <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleThermalVision">ToggleThermalVision</a></td>
-
-  </tr>
-
+ <tr>
+   <th>T</th>
+ </tr>
+ <tr>
+   <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleHUDComponentForPlayer">ToggleHUDComponentForPlayer</a> 
+   </td>
+ </tr>
+ <tr>
+  <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePauseMenuAbility">TogglePauseMenuAbility</a></td>
+ </tr>
+ <tr>
+  <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerAction">TogglePlayerAction</a></td>
+ </tr>
+ <tr>
+  <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerDriveOnWater">TogglePlayerDriveOnWater</a></td>
+ </tr>
+ <tr>
+  <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerFrozen">TogglePlayerFrozen</a></td>
+ </tr>
+ <tr>
+  <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerSwitchReload">TogglePlayerSwitchReload</a></td>
+ </tr>
+ <tr>
+  <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerInfiniteRun">TogglePlayerInfiniteRun</a></td>
+ </tr>
+ <tr>
+  <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerVehicleBlips">TogglePlayerVehicleBlips</a></td>
+ </tr>
+ <tr>
+  <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/TogglePlayerInfiniteOxygen">TogglePlayerInfiniteOxygen</a></td>
+ </tr>
+ <tr>
+  <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleWaterBuoyancy">ToggleWaterBuoyancy</a></td>
+ </tr>
+ <tr>
+  <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleUnderwaterEffect">ToggleUnderwaterEffect</a></td>
+ </tr>
+ <tr>
+  <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleNightVision">ToggleNightVision</a></td>
+ </tr>
+ <tr>
+  <td><a href="https://github.com/KingHual/SA-MP-Plus/wiki/ToggleThermalVision">ToggleThermalVision</a></td>
+ </tr>
 </table>
 
 ## Callbacks
+
 <table>
-	<tr>
-		<th>Callbacks</th>
-		<th></th>
-	</tr>
-	<tr>
-		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerOpenPauseMenu">OnPlayerOpenPauseMenu</td></a>
-		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerClosePauseMenu">OnPlayerClosePauseMenu</td></a>
-	</tr>
-
-	<tr>
-		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerEnterPauseSubMenu">OnPlayerEnterPauseSubMenu</td></a>
-		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnDriverDriveByShot">OnDriverDriveByShot</td></a>
-	</tr>
-
-	<tr>
-		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerStunt">OnPlayerStunt</td></a>
-		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerResolutionChange">OnPlayerResolutionChange</td></a>
-	</tr>
-
-	<tr>
-		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerSAMPPConnect">OnPlayerSAMPPConnect</td></a>
-		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerSAMPPJoin">OnPlayerSAMPPJoin</td></a>
-	</tr>
-
-	<tr>
-		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerClick">OnPlayerClick</td></a>
-		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerChangeRadioStation">OnPlayerChangeRadioStation</td></a>
-	</tr>
-	<tr>
-		<td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerDrinkSprunk">OnPlayerDrinkSprunk</td></a>
-		<td> </td>
-	</tr>
+  <tr>
+  <th>Callbacks</th>
+  <th></th>
+ </tr>
+ <tr>
+  <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerOpenPauseMenu">OnPlayerOpenPauseMenu</td></a>
+  <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerClosePauseMenu">OnPlayerClosePauseMenu</td></a>
+ </tr>
+ <tr>
+  <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerEnterPauseSubMenu">OnPlayerEnterPauseSubMenu</td></a>
+  <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnDriverDriveByShot">OnDriverDriveByShot</td></a>
+ </tr>
+ <tr>
+  <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerStunt">OnPlayerStunt</td></a>
+  <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerResolutionChange">OnPlayerResolutionChange</td></a>
+ </tr>
+ <tr>
+  <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerSAMPPConnect">OnPlayerSAMPPConnect</td></a>
+  <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerSAMPPJoin">OnPlayerSAMPPJoin</td></a>
+ </tr>
+ <tr>
+  <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerClick">OnPlayerClick</td></a>
+  <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerChangeRadioStation">OnPlayerChangeRadioStation</td></a>
+ </tr>
+ <tr>
+  <td> <a href="https://github.com/KingHual/SA-MP-Plus/wiki/OnPlayerDrinkSprunk">OnPlayerDrinkSprunk</td></a>
+  <td> </td>
+ </tr>
 </table>
